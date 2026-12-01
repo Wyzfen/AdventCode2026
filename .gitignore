@@ -1,0 +1,8 @@
+bin/
+obj/
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
+/AdventCode2026.sln.DotSettings.user
+/.idea/.idea.AdventCode2026/.idea/indexLayout.xml
+/.idea/.idea.AdventCode2026/.idea/vcs.xml
